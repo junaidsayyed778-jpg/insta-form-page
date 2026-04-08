@@ -1,0 +1,22 @@
+/* index.css */
+
+/* Base margin & padding reset */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Form max-height */
+form {
+  max-height: 80vh; /* Adjust as needed (e.g., 600px, 100%, 90vh) */
+  overflow-y: auto; /* Adds scroll when content exceeds max-height */
+}
